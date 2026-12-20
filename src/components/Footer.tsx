@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Mail, MessageCircle, MapPin } from "lucide-react";
 import { siteConfig, getWhatsAppUrl } from "@/config/site";
 import { PillarLogo } from "./PillarLogo";
+import { ObfuscatedEmail } from "./ObfuscatedEmail";
 
 export function Footer() {
   const year = new Date().getFullYear();
@@ -28,12 +29,7 @@ export function Footer() {
               </p>
               <p className="flex items-center gap-2">
                 <Mail className="h-3.5 w-3.5 text-[#25c96f]" />
-                <a
-                  href={`mailto:${siteConfig.supportEmail}`}
-                  className="hover:text-[#25c96f] transition-colors"
-                >
-                  {siteConfig.supportEmail}
-                </a>
+                <ObfuscatedEmail />
               </p>
               <p className="flex items-center gap-2">
                 <MessageCircle className="h-3.5 w-3.5 text-[#25c96f]" />

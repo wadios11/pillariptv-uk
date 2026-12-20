@@ -5,6 +5,7 @@ import { buildMetadata } from "@/lib/seo";
 import { siteConfig, getWhatsAppUrl } from "@/config/site";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { ContactForm } from "@/components/ContactForm";
+import { ObfuscatedEmail } from "@/components/ObfuscatedEmail";
 
 export const metadata = buildMetadata({
   title: "Contact Pillar IPTV UK — Support & Enquiries",
@@ -81,21 +82,18 @@ export default function ContactPage() {
                 </span>
               </a>
 
-              <a
-                href={`mailto:${siteConfig.supportEmail}`}
-                className="dark-card flex flex-col items-start p-6 transition-colors hover:border-[#25c96f]"
-              >
+              <div className="dark-card flex flex-col items-start p-6 transition-colors hover:border-[#25c96f]">
                 <div className="flex h-12 w-12 items-center justify-center rounded-full bg-[#25c96f] text-black">
                   <Mail className="h-6 w-6" />
                 </div>
                 <h3 className="mt-4 text-xl font-semibold text-[#25c96f]">Email</h3>
                 <p className="mt-1 break-all text-sm text-[#c6cbd2]">
-                  {siteConfig.supportEmail}
+                  <ObfuscatedEmail className="text-[#c6cbd2] hover:text-[#25c96f]" />
                 </p>
                 <span className="mt-3 text-xs font-semibold text-white">
-                  Send an Email →
+                  <ObfuscatedEmail label="Send an Email →" className="text-white hover:text-[#25c96f]" />
                 </span>
-              </a>
+              </div>
             </div>
 
             <div className="dark-card space-y-3 p-6 text-sm text-[#c6cbd2]">

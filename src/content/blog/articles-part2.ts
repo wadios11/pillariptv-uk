@@ -16,7 +16,7 @@ export const ARTICLES_PART_2: BlogArticle[] = [
     author: "Pillar IPTV UK Editorial Team",
     publishedAt: "2026-09-01",
     readingTimeMinutes: 8,
-    featuredImage: "/images/uk-sports-4k.jpg",
+    featuredImage: "/images/uk-sports-4k.webp",
     featuredImageAlt: "UK IPTV troubleshooting checklist for buffering and black screen fixes",
     quickAnswerHeading: "5-Minute UK Quick Fixes to Try First",
     quickAnswerPoints: [
@@ -73,7 +73,7 @@ export const ARTICLES_PART_2: BlogArticle[] = [
     author: "Pillar IPTV UK Editorial Team",
     publishedAt: "2026-12-02",
     readingTimeMinutes: 9,
-    featuredImage: "/images/uk-sports-4k.jpg",
+    featuredImage: "/images/uk-sports-4k.webp",
     featuredImageAlt: "12 solutions to fix IPTV buffering on UK broadband",
     quickAnswerHeading: "Minimum UK Broadband Speeds for Buffer-Free IPTV",
     quickAnswerPoints: [
@@ -131,7 +131,7 @@ export const ARTICLES_PART_2: BlogArticle[] = [
     author: "Pillar IPTV UK Editorial Team",
     publishedAt: "2026-09-29",
     readingTimeMinutes: 7,
-    featuredImage: "/images/uk-sports-4k.jpg",
+    featuredImage: "/images/uk-sports-4k.webp",
     featuredImageAlt: "Advanced IPTV buffering diagnostics and codec tuning",
     quickAnswerHeading: "5 Overlooked Technical Fixes",
     quickAnswerPoints: [
@@ -184,7 +184,7 @@ export const ARTICLES_PART_2: BlogArticle[] = [
     author: "Pillar IPTV UK Editorial Team",
     publishedAt: "2026-10-13",
     readingTimeMinutes: 6,
-    featuredImage: "/images/hero-showcase.jpg",
+    featuredImage: "/images/hero-showcase.webp",
     featuredImageAlt: "Fixing UK IPTV Electronic Programme Guide time offsets",
     quickAnswerHeading: "Quickest Ways to Restore a Broken UK EPG",
     quickAnswerPoints: [
@@ -240,7 +240,7 @@ export const ARTICLES_PART_2: BlogArticle[] = [
     author: "Pillar IPTV UK Editorial Team",
     publishedAt: "2026-09-23",
     readingTimeMinutes: 6,
-    featuredImage: "/images/hero-showcase.jpg",
+    featuredImage: "/images/hero-showcase.webp",
     featuredImageAlt: "Fixing IPTV Smarters failed to authorise error on UK devices",
     quickAnswerHeading: "Top 5 Causes of 'Failed to Authorise' in the UK",
     quickAnswerPoints: [
@@ -292,7 +292,7 @@ export const ARTICLES_PART_2: BlogArticle[] = [
     author: "Pillar IPTV UK Editorial Team",
     publishedAt: "2026-09-11",
     readingTimeMinutes: 7,
-    featuredImage: "/images/hero-showcase.jpg",
+    featuredImage: "/images/hero-showcase.webp",
     featuredImageAlt: "UK VPN setup guide for Firestick and Smart TV streaming privacy",
     quickAnswerHeading: "What a VPN Does (and Does Not Do) in the UK",
     quickAnswerPoints: [
@@ -343,7 +343,7 @@ export const ARTICLES_PART_2: BlogArticle[] = [
     author: "Pillar IPTV UK Editorial Team",
     publishedAt: "2026-08-13",
     readingTimeMinutes: 7,
-    featuredImage: "/images/hero-showcase.jpg",
+    featuredImage: "/images/hero-showcase.webp",
     featuredImageAlt: "Guide to legal IPTV streaming and UK TV Licensing compliance",
     quickAnswerHeading: "IPTV Legality in the UK: The Key Distinction",
     quickAnswerPoints: [
@@ -394,7 +394,7 @@ export const ARTICLES_PART_2: BlogArticle[] = [
     author: "Pillar IPTV UK Editorial Team",
     publishedAt: "2026-08-16",
     readingTimeMinutes: 7,
-    featuredImage: "/images/hero-showcase.jpg",
+    featuredImage: "/images/hero-showcase.webp",
     featuredImageAlt: "UK consumer checklist for spotting and avoiding IPTV scams",
     quickAnswerHeading: "7 Red Flags Every UK Buyer Should Watch For",
     quickAnswerPoints: [
@@ -442,7 +442,7 @@ export const ARTICLES_PART_2: BlogArticle[] = [
     author: "Pillar IPTV UK Editorial Team",
     publishedAt: "2026-12-09",
     readingTimeMinutes: 8,
-    featuredImage: "/images/hero-showcase.jpg",
+    featuredImage: "/images/hero-showcase.webp",
     featuredImageAlt: "10-point UK IPTV free trial testing checklist",
     quickAnswerHeading: "What to Test During Your 24-Hour UK Free Trial",
     quickAnswerPoints: [

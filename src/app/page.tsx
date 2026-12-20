@@ -28,9 +28,9 @@ import { ReviewsSection } from "@/components/ReviewsSection";
 import { TrialCtaBanner } from "@/components/TrialCtaBanner";
 
 export const metadata = buildMetadata({
-  title: "IPTV UK — Best UK IPTV Subscription Plans, 4K Streaming & Free Trial",
+  title: "IPTV UK — Best UK IPTV Plans, 4K Streaming & Free Trial",
   description:
-    "Explore flexible UK IPTV subscription plans in GBP (£) for Firestick, Smart TVs, Apple TV and Android. Test UK regional TV, sports, films and EPG with a 24-hour free trial.",
+    "Flexible UK IPTV plans in GBP (£) for Firestick, Smart TV & Apple TV. Test UK regional TV, live sports, films and EPG with a 24-hour free trial today.",
   path: "/",
   keywords: [
     "IPTV UK",
@@ -135,14 +135,14 @@ export default function HomePage() {
 
           {/* Right Hero Showcase Visual */}
           <div className="lg:col-span-6">
-            <div className="relative overflow-hidden rounded-2xl border border-[#25c96f]/25 bg-[#0f1310] shadow-[0_24px_80px_rgba(0,0,0,0.65)]">
+            <div className="relative aspect-square overflow-hidden rounded-2xl border border-[#25c96f]/25 bg-[#0f1310] shadow-[0_24px_80px_rgba(0,0,0,0.65)]">
               <Image
-                src="/images/hero-showcase.jpg"
+                src="/images/hero-showcase.webp"
                 alt="UK 4K Smart TV streaming setup in a modern British living room"
-                width={900}
-                height={900}
+                width={640}
+                height={640}
                 priority
-                className="h-auto w-full object-cover"
+                className="h-full w-full object-cover"
               />
               <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/90 via-black/45 to-transparent p-5">
                 <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-white/90">
@@ -229,13 +229,13 @@ export default function HomePage() {
       <section className="py-12 sm:py-20">
         <div className="mx-auto grid max-w-[1280px] items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
           <div className="lg:col-span-6">
-            <div className="overflow-hidden rounded-2xl border border-white/10 bg-[#121614]">
+            <div className="aspect-video overflow-hidden rounded-2xl border border-white/10 bg-[#121614]">
               <Image
-                src="/images/uk-sports-4k.jpg"
+                src="/images/uk-sports-4k.webp"
                 alt="4K British football match streaming on a widescreen UK living room TV"
-                width={1000}
-                height={563}
-                className="h-auto w-full object-cover"
+                width={768}
+                height={432}
+                className="h-full w-full object-cover"
               />
             </div>
           </div>
@@ -469,13 +469,13 @@ export default function HomePage() {
           </div>
 
           <div className="lg:col-span-6">
-            <div className="overflow-hidden rounded-2xl border border-[#25c96f]/25 bg-[#0f1310] shadow-2xl">
+            <div className="aspect-[4/3] overflow-hidden rounded-2xl border border-[#25c96f]/25 bg-[#0f1310] shadow-2xl">
               <Image
-                src="/images/reseller-panel.jpg"
+                src="/images/reseller-panel.webp"
                 alt="UK IPTV reseller management dashboard displayed on desktop monitor and laptop"
-                width={960}
-                height={720}
-                className="h-auto w-full object-cover"
+                width={720}
+                height={540}
+                className="h-full w-full object-cover"
               />
             </div>
           </div>

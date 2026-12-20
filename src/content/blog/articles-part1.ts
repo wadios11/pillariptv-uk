@@ -16,7 +16,7 @@ export const ARTICLES_PART_1: BlogArticle[] = [
     author: "Pillar IPTV UK Editorial Team",
     publishedAt: "2026-12-15",
     readingTimeMinutes: 8,
-    featuredImage: "/images/hero-showcase.jpg",
+    featuredImage: "/images/hero-showcase.webp",
     featuredImageAlt: "Amazon Fire TV Stick IPTV player interface comparison for UK viewers",
     quickAnswerHeading: "Which IPTV Player Is Best for Firestick in the UK?",
     quickAnswerPoints: [
@@ -113,7 +113,7 @@ export const ARTICLES_PART_1: BlogArticle[] = [
     author: "Pillar IPTV UK Editorial Team",
     publishedAt: "2026-12-02",
     readingTimeMinutes: 9,
-    featuredImage: "/images/hero-showcase.jpg",
+    featuredImage: "/images/hero-showcase.webp",
     featuredImageAlt: "Comparison of seven Firestick IPTV apps for UK streaming",
     quickAnswerHeading: "Top 7 Firestick Players at a Glance",
     quickAnswerPoints: [
@@ -184,7 +184,7 @@ export const ARTICLES_PART_1: BlogArticle[] = [
     author: "Pillar IPTV UK Editorial Team",
     publishedAt: "2026-04-10",
     readingTimeMinutes: 7,
-    featuredImage: "/images/hero-showcase.jpg",
+    featuredImage: "/images/hero-showcase.webp",
     featuredImageAlt: "Five top IPTV apps running on Amazon Fire TV Stick in the UK",
     quickAnswerHeading: "Key Findings From Our UK Firestick App Review",
     quickAnswerPoints: [
@@ -248,7 +248,7 @@ export const ARTICLES_PART_1: BlogArticle[] = [
     author: "Pillar IPTV UK Editorial Team",
     publishedAt: "2026-09-20",
     readingTimeMinutes: 7,
-    featuredImage: "/images/uk-sports-4k.jpg",
+    featuredImage: "/images/uk-sports-4k.webp",
     featuredImageAlt: "Amazon Fire TV Stick 4K Max setup for UK 4K streaming",
     quickAnswerHeading: "Why the Fire TV Stick 4K Max (2nd Gen) Tops UK Comparisons",
     quickAnswerPoints: [
@@ -308,7 +308,7 @@ export const ARTICLES_PART_1: BlogArticle[] = [
     author: "Pillar IPTV UK Editorial Team",
     publishedAt: "2026-11-27",
     readingTimeMinutes: 8,
-    featuredImage: "/images/hero-showcase.jpg",
+    featuredImage: "/images/hero-showcase.webp",
     featuredImageAlt: "Step-by-step Firestick IPTV installation guide for UK households",
     quickAnswerHeading: "5-Minute Overview: Installing IPTV on a UK Firestick",
     quickAnswerPoints: [
@@ -377,7 +377,7 @@ export const ARTICLES_PART_1: BlogArticle[] = [
     author: "Pillar IPTV UK Editorial Team",
     publishedAt: "2026-09-07",
     readingTimeMinutes: 7,
-    featuredImage: "/images/hero-showcase.jpg",
+    featuredImage: "/images/hero-showcase.webp",
     featuredImageAlt: "Samsung Smart TV Tizen IPTV setup guide in the UK",
     quickAnswerHeading: "Fastest Way to Set Up IPTV on a UK Samsung TV",
     quickAnswerPoints: [
@@ -440,7 +440,7 @@ export const ARTICLES_PART_1: BlogArticle[] = [
     author: "Pillar IPTV UK Editorial Team",
     publishedAt: "2026-08-26",
     readingTimeMinutes: 6,
-    featuredImage: "/images/hero-showcase.jpg",
+    featuredImage: "/images/hero-showcase.webp",
     featuredImageAlt: "IBO Pro Player setup workflow for UK devices",
     quickAnswerHeading: "4 Steps to Configure IBO Pro Player",
     quickAnswerPoints: [
@@ -499,7 +499,7 @@ export const ARTICLES_PART_1: BlogArticle[] = [
     author: "Pillar IPTV UK Editorial Team",
     publishedAt: "2026-11-11",
     readingTimeMinutes: 7,
-    featuredImage: "/images/hero-showcase.jpg",
+    featuredImage: "/images/hero-showcase.webp",
     featuredImageAlt: "Apple TV 4K UK IPTV streaming setup guide",
     quickAnswerHeading: "Best Apps & Tips for Apple TV 4K in the UK",
     quickAnswerPoints: [
@@ -555,7 +555,7 @@ export const ARTICLES_PART_1: BlogArticle[] = [
     author: "Pillar IPTV UK Editorial Team",
     publishedAt: "2026-10-20",
     readingTimeMinutes: 6,
-    featuredImage: "/images/hero-showcase.jpg",
+    featuredImage: "/images/hero-showcase.webp",
     featuredImageAlt: "Roku streaming stick vs Firestick IPTV guide for UK viewers",
     quickAnswerHeading: "The Honest Truth About IPTV on Roku in the UK",
     quickAnswerPoints: [

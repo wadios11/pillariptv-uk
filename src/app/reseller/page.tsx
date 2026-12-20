@@ -133,13 +133,14 @@ export default function ResellerPage() {
           </div>
 
           <div className="lg:col-span-6">
-            <div className="overflow-hidden rounded-2xl border border-[#25c96f]/25 bg-[#0f1310] shadow-2xl">
+            <div className="aspect-[4/3] overflow-hidden rounded-2xl border border-[#25c96f]/25 bg-[#0f1310] shadow-2xl">
               <Image
-                src="/images/reseller-panel.jpg"
+                src="/images/reseller-panel.webp"
                 alt="UK IPTV Reseller Panel dashboard interface on desktop and laptop"
-                width={960}
-                height={720}
-                className="h-auto w-full object-cover"
+                width={720}
+                height={540}
+                priority
+                className="h-full w-full object-cover"
               />
             </div>
           </div>

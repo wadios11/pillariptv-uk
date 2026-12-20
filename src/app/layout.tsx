@@ -38,11 +38,26 @@ export default function RootLayout({
   return (
     <html lang="en-GB">
       <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link
-          href="https://fonts.googleapis.com/css2?family=Gruppo&family=Karla:wght@300;400;600;700&display=swap"
-          rel="stylesheet"
+          rel="preload"
+          href="/fonts/gruppo-400.woff2"
+          as="font"
+          type="font/woff2"
+          crossOrigin="anonymous"
+        />
+        <link
+          rel="preload"
+          href="/fonts/karla-variable.woff2"
+          as="font"
+          type="font/woff2"
+          crossOrigin="anonymous"
+        />
+        <link
+          rel="preload"
+          href="/images/hero-showcase.webp"
+          as="image"
+          type="image/webp"
+          fetchPriority="high"
         />
       </head>
       <body className="min-h-screen bg-[#0c0c0c] text-[#d1d1d1] antialiased selection:bg-[#25c96f]/30 selection:text-white">

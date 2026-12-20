@@ -20,7 +20,7 @@ export function buildMetadata({
   type = "website",
   publishedTime,
   modifiedTime,
-  image = "/images/hero-showcase.jpg",
+  image = "/images/hero-showcase.webp",
 }: BuildMetadataInput): Metadata {
   const canonicalUrl = `${siteConfig.siteUrl}${path === "/" ? "" : path}`;
   const imageUrl = image.startsWith("http") ? image : `${siteConfig.siteUrl}${image}`;
@@ -71,7 +71,6 @@ export function buildOrganizationJsonLd() {
     "@type": "Organization",
     name: siteConfig.brandName,
     url: siteConfig.siteUrl,
-    email: siteConfig.supportEmail,
     areaServed: {
       "@type": "Country",
       name: "United Kingdom",
@@ -79,7 +78,7 @@ export function buildOrganizationJsonLd() {
     contactPoint: {
       "@type": "ContactPoint",
       contactType: "customer support",
-      email: siteConfig.supportEmail,
+      url: `${siteConfig.siteUrl}/contact`,
       areaServed: "GB",
       availableLanguage: ["English"],
     },

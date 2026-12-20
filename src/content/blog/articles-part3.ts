@@ -16,7 +16,7 @@ export const ARTICLES_PART_3: BlogArticle[] = [
     author: "Pillar IPTV UK Editorial Team",
     publishedAt: "2026-11-27",
     readingTimeMinutes: 9,
-    featuredImage: "/images/uk-sports-4k.jpg",
+    featuredImage: "/images/uk-sports-4k.webp",
     featuredImageAlt: "Expert buying guide to evaluating UK IPTV services",
     quickAnswerHeading: "7 Essential Features Every Good UK IPTV Service Should Offer",
     quickAnswerPoints: [
@@ -79,7 +79,7 @@ export const ARTICLES_PART_3: BlogArticle[] = [
     author: "Pillar IPTV UK Editorial Team",
     publishedAt: "2026-12-06",
     readingTimeMinutes: 8,
-    featuredImage: "/images/hero-showcase.jpg",
+    featuredImage: "/images/hero-showcase.webp",
     featuredImageAlt: "UK IPTV subscription pricing breakdown in GBP",
     quickAnswerHeading: "Typical UK IPTV Cost Ranges (GBP £)",
     quickAnswerPoints: [
@@ -137,7 +137,7 @@ export const ARTICLES_PART_3: BlogArticle[] = [
     author: "Pillar IPTV UK Editorial Team",
     publishedAt: "2026-10-10",
     readingTimeMinutes: 7,
-    featuredImage: "/images/hero-showcase.jpg",
+    featuredImage: "/images/hero-showcase.webp",
     featuredImageAlt: "Breakdown of real UK IPTV setup and ongoing costs",
     quickAnswerHeading: "4 Extra Items UK Households Often Forget to Budget",
     quickAnswerPoints: [
@@ -182,7 +182,7 @@ export const ARTICLES_PART_3: BlogArticle[] = [
     author: "Pillar IPTV UK Editorial Team",
     publishedAt: "2026-09-15",
     readingTimeMinutes: 7,
-    featuredImage: "/images/hero-showcase.jpg",
+    featuredImage: "/images/hero-showcase.webp",
     featuredImageAlt: "Comparing UK pay-TV bills against flexible streaming setups",
     quickAnswerHeading: "Smart Ways British Households Lower Annual TV Spend",
     quickAnswerPoints: [
@@ -227,7 +227,7 @@ export const ARTICLES_PART_3: BlogArticle[] = [
     author: "Pillar IPTV UK Editorial Team",
     publishedAt: "2026-09-04",
     readingTimeMinutes: 7,
-    featuredImage: "/images/uk-sports-4k.jpg",
+    featuredImage: "/images/uk-sports-4k.webp",
     featuredImageAlt: "Comparison of IPTV live UK TV versus Netflix on-demand streaming",
     quickAnswerHeading: "The Core Difference for UK Viewers",
     quickAnswerPoints: [
@@ -281,7 +281,7 @@ export const ARTICLES_PART_3: BlogArticle[] = [
     author: "Pillar IPTV UK Editorial Team",
     publishedAt: "2026-11-06",
     readingTimeMinutes: 8,
-    featuredImage: "/images/hero-showcase.jpg",
+    featuredImage: "/images/hero-showcase.webp",
     featuredImageAlt: "UK buyer guide for choosing a reliable IPTV provider",
     quickAnswerHeading: "Look Past Inflated Channel Counts",
     quickAnswerPoints: [
@@ -334,7 +334,7 @@ export const ARTICLES_PART_3: BlogArticle[] = [
     author: "Pillar IPTV UK Editorial Team",
     publishedAt: "2026-08-18",
     readingTimeMinutes: 6,
-    featuredImage: "/images/hero-showcase.jpg",
+    featuredImage: "/images/hero-showcase.webp",
     featuredImageAlt: "Matching UK viewing habits to the right IPTV plan and device",
     quickAnswerHeading: "Match Your Household Profile in 60 Seconds",
     quickAnswerPoints: [
@@ -378,7 +378,7 @@ export const ARTICLES_PART_3: BlogArticle[] = [
     author: "Pillar IPTV UK Editorial Team",
     publishedAt: "2026-11-21",
     readingTimeMinutes: 8,
-    featuredImage: "/images/reseller-panel.jpg",
+    featuredImage: "/images/reseller-panel.webp",
     featuredImageAlt: "UK IPTV reseller panel management guide and GBP credit model",
     quickAnswerHeading: "How the UK IPTV Reseller Model Works",
     quickAnswerPoints: [

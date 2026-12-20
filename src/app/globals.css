@@ -1,5 +1,21 @@
 @import "tailwindcss";
 
+@font-face {
+  font-family: "Gruppo";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/gruppo-400.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Karla";
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url("/fonts/karla-variable.woff2") format("woff2");
+}
+
 :root {
   --font-gruppo: "Gruppo", sans-serif;
   --font-karla: "Karla", sans-serif;

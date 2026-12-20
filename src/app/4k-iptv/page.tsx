@@ -88,13 +88,14 @@ export default function FourKIptvPage() {
             </div>
 
             <div className="lg:col-span-6">
-              <div className="overflow-hidden rounded-2xl border border-[#25c96f]/25">
+              <div className="aspect-video overflow-hidden rounded-2xl border border-[#25c96f]/25">
                 <Image
-                  src="/images/uk-sports-4k.jpg"
+                  src="/images/uk-sports-4k.webp"
                   alt="4K Ultra HD UK sports streaming experience on a large Smart TV"
-                  width={1000}
-                  height={563}
-                  className="h-auto w-full object-cover"
+                  width={768}
+                  height={432}
+                  priority
+                  className="h-full w-full object-cover"
                 />
               </div>
             </div>
