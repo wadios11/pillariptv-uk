@@ -23,6 +23,9 @@ export default defineConfig({
     },
     env: {
       ASSETS: bindings.assets(),
+      EMAIL: bindings.sendEmail({
+        destinationAddress: "zulachiads1@gmail.com",
+      }),
     },
   }),
 });
