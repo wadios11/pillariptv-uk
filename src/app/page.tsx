@@ -7,7 +7,6 @@ import {
   MonitorSmartphone,
   Film,
   Trophy,
-  Tv,
   Sparkles,
   CheckCircle2,
   Zap,
@@ -21,6 +20,7 @@ import { siteConfig } from "@/config/site";
 import { HOME_FAQS } from "@/config/faq";
 import { buildMetadata, buildFaqJsonLd } from "@/lib/seo";
 import { DeviceMarquee } from "@/components/DeviceMarquee";
+import { AppLogosMarquee } from "@/components/AppLogosMarquee";
 import { PricingSection } from "@/components/PricingSection";
 import { AppInterfacePreview } from "@/components/AppInterfacePreview";
 import { FaqAccordion } from "@/components/FaqAccordion";
@@ -482,21 +482,25 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 10. OPTIMISED INTERFACE FOR TIVIMATE & IBO PRO PLAYER */}
-      <section className="py-16 sm:py-20">
+      {/* 10. COMPATIBLE IPTV APPS & SERVER BADGES MARQUEE */}
+      <AppLogosMarquee />
+
+      {/* 11. OPTIMISED INTERFACE FOR TIVIMATE & IPTV SMARTERS */}
+      <section className="py-12 sm:py-16">
         <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
           <div className="mx-auto mb-10 max-w-3xl text-center">
-            <span className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.04] px-4 py-1.5 text-xs font-medium text-[#d1d1d1]">
-              <Tv className="h-3.5 w-3.5 text-[#25c96f]" />
-              Player Compatibility
-            </span>
-            <h2 className="mt-4 font-display text-3xl font-semibold text-white sm:text-[38px]">
+            <h2 className="font-display text-3xl font-semibold text-white sm:text-[38px]">
               Optimised Interface for{" "}
-              <span className="text-[#25c96f]">TiviMate, OTT Navigator &amp; IBO Pro</span>
+              <span className="text-[#25c96f]">TiviMate &amp; IPTV Smarters</span>
             </h2>
-            <p className="mt-3 text-base text-[#b8bec7]">
-              Clean Xtream Codes and M3U playlist structure with UK-timed EPG data so
-              browsing channels on Firestick, Android TV, Samsung or LG feels effortless.
+            <p className="mt-3 text-base leading-relaxed text-[#d1d1d1]">
+              Take a look at our seamless{" "}
+              <span className="font-medium text-[#25c96f]">IPTV app</span> interface in
+              action. Designed for the ultimate user experience across Firestick,
+              Android, and Smart TV, our platform offers an easy-to-use EPG (Electronic
+              Programme Guide), fast channel zapping, and high-quality 4K playback.
+              Whether you&apos;re browsing UK live TV or the latest VOD, everything is
+              just one click away.
             </p>
           </div>
 
