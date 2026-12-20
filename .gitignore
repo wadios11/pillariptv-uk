@@ -1,0 +1,30 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# Next.js / Build outputs
+/.next/
+/out/
+/.open-next/
+/.wrangler/
+/dist/
+/build/
+
+# Environment variables
+.env
+.env*.local
+.dev.vars
+
+# Debug & Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
+next-env.d.ts
+.vinext/
+.cloudflare/
