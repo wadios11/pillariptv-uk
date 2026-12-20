@@ -57,12 +57,15 @@ export default function PrivacyPolicyPage() {
 
           <section className="space-y-2">
             <h2 className="font-display text-2xl font-semibold text-white">
-              3. Cookies &amp; Technical Logs
+              3. Cookies &amp; Analytics
             </h2>
             <p>
               This website uses strictly necessary technical functionality for page
-              delivery and form submission. We do not sell your personal information to
-              third-party data brokers or advertising networks.
+              delivery and form submission, as well as Google Analytics 4 (with IP
+              anonymisation enabled) to understand aggregate UK traffic and page
+              performance. You may opt out of Google Analytics via your browser cookie
+              settings or Google&apos;s official opt-out add-on. We never sell your
+              personal information to third-party data brokers.
             </p>
           </section>
 

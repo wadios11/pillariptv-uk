@@ -4,6 +4,7 @@ import { siteConfig } from "@/config/site";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
+import { GoogleAnalytics } from "@/components/GoogleAnalytics";
 import { buildOrganizationJsonLd } from "@/lib/seo";
 
 export const metadata: Metadata = {
@@ -18,6 +19,13 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
+  ...(siteConfig.analytics.gscVerificationToken
+    ? {
+        verification: {
+          google: siteConfig.analytics.gscVerificationToken,
+        },
+      }
+    : {}),
 };
 
 export default function RootLayout({
@@ -38,6 +46,7 @@ export default function RootLayout({
         />
       </head>
       <body className="min-h-screen bg-[#0c0c0c] text-[#d1d1d1] antialiased selection:bg-[#25c96f]/30 selection:text-white">
+        <GoogleAnalytics measurementId={siteConfig.analytics.ga4MeasurementId} />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }}

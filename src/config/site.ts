@@ -14,6 +14,13 @@ export const siteConfig = {
   currency: "GBP",
   currencySymbol: "£",
   supportEmail: "support@pillariptv.uk",
+  analytics: {
+    ga4MeasurementId:
+      process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || "G-V0BF94P72Y",
+    gscVerificationToken:
+      process.env.NEXT_PUBLIC_GSC_VERIFICATION ||
+      "IRjU-HMFKMDWdwt6KwhdQRs7M83QAV-lKuRGuAVU-vc",
+  },
   // Update with your verified UK WhatsApp business number in international format (no + or spaces)
   whatsappNumber: "447000000000",
   whatsappDisplay: "+44 7000 000000",
