@@ -50,10 +50,10 @@ export function Header() {
         {/* Desktop CTA */}
         <div className="hidden items-center gap-3 lg:flex">
           <Link
-            href="/subscription"
-            className="btn-dark-header rounded-[5px] px-7 py-3 text-[15px] font-medium"
+            href="/free-trial"
+            className="btn-neon-trial rounded-[6px] px-6 py-3 text-[15px] font-bold tracking-wide shadow-[0_0_20px_rgba(37,201,111,0.35)]"
           >
-            Get Started
+            Get Free Trial
           </Link>
         </div>
 
@@ -93,20 +93,20 @@ export function Header() {
                 </Link>
               );
             })}
-            <div className="mt-3 flex flex-col gap-2 border-t border-white/10 pt-3">
-              <Link
-                href="/subscription"
-                onClick={() => setMobileOpen(false)}
-                className="btn-emerald rounded-[5px] px-5 py-3 text-center text-sm font-semibold uppercase tracking-wide"
-              >
-                View UK Plans
-              </Link>
+            <div className="mt-3 flex flex-col gap-2.5 border-t border-white/10 pt-3">
               <Link
                 href="/free-trial"
                 onClick={() => setMobileOpen(false)}
-                className="btn-dark-header rounded-[5px] px-5 py-3 text-center text-sm font-medium"
+                className="btn-neon-trial rounded-[6px] px-5 py-3 text-center text-sm font-bold uppercase tracking-wide"
               >
-                Start 24-Hour Free Trial
+                Get Free Trial
+              </Link>
+              <Link
+                href="/subscription"
+                onClick={() => setMobileOpen(false)}
+                className="rounded-[6px] border-2 border-[#25c96f] bg-[#25c96f]/10 px-5 py-3 text-center text-sm font-bold uppercase tracking-wide text-white"
+              >
+                Check Pricing
               </Link>
             </div>
           </nav>

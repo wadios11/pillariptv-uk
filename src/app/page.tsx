@@ -14,6 +14,8 @@ import {
   Globe,
   Layers,
   ArrowRight,
+  Play,
+  Tag,
 } from "lucide-react";
 import { siteConfig } from "@/config/site";
 import { HOME_FAQS } from "@/config/faq";
@@ -71,6 +73,11 @@ export default function HomePage() {
       <section className="hero-ambient pt-12 pb-16 sm:pt-20 sm:pb-24">
         <div className="mx-auto grid max-w-[1280px] items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
           <div className="lg:col-span-6">
+            <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-[#25c96f]/45 bg-[#25c96f]/12 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-[#a4ffb1]">
+              <span className="h-2 w-2 animate-pulse rounded-full bg-[#00f076]" />
+              24-Hour Free UK Trial · No Card Required
+            </div>
+
             <h1 className="font-display text-4xl font-semibold leading-[1.12] text-white sm:text-[50px]">
               IPTV UK — Your Trusted UK IPTV Provider for{" "}
               <span className="text-[#25c96f]">Live TV, Sports &amp; Films</span>
@@ -84,8 +91,27 @@ export default function HomePage() {
               trial before you decide.
             </p>
 
+            {/* High-Visibility Hero CTAs: Free Trial + Check Pricing */}
+            <div className="mt-8 flex flex-col gap-3.5 sm:flex-row sm:flex-wrap sm:items-center">
+              <Link
+                href="/free-trial"
+                className="btn-neon-trial inline-flex items-center justify-center gap-2.5 rounded-[7px] px-8 py-4 text-base font-extrabold uppercase tracking-wider shadow-[0_0_30px_rgba(0,240,118,0.4)]"
+              >
+                <Play className="h-4 w-4 fill-current" />
+                Get Free Trial
+                <ArrowRight className="h-4 w-4" />
+              </Link>
+              <Link
+                href="#pricing"
+                className="inline-flex items-center justify-center gap-2.5 rounded-[7px] border-2 border-[#25c96f] bg-[#25c96f]/15 px-8 py-4 text-base font-bold uppercase tracking-wider text-white shadow-[0_0_22px_rgba(37,201,111,0.2)] transition-all hover:bg-[#25c96f] hover:text-black"
+              >
+                <Tag className="h-4 w-4" />
+                Check Pricing
+              </Link>
+            </div>
+
             {/* KPI Stats Row matching reference */}
-            <div className="mt-8 flex flex-wrap items-center gap-8">
+            <div className="mt-9 flex flex-wrap items-center gap-8 border-t border-white/10 pt-7">
               <div className="border-r border-white/25 pr-8">
                 <p className="font-display text-4xl font-semibold text-[#25c96f]">24 Hr</p>
                 <h2 className="mt-1 text-sm font-light text-[#d1d1d1]">
@@ -104,22 +130,6 @@ export default function HomePage() {
                   No Long-Term Contract
                 </h2>
               </div>
-            </div>
-
-            {/* Stacked Hero CTAs matching reference */}
-            <div className="mt-9 flex flex-col items-start gap-3.5 sm:flex-row sm:items-center">
-              <Link
-                href="/subscription"
-                className="btn-emerald inline-block rounded-[5px] px-9 py-4 text-sm font-semibold uppercase tracking-wider"
-              >
-                Check UK Plans
-              </Link>
-              <Link
-                href="/free-trial"
-                className="btn-emerald inline-block rounded-[5px] px-9 py-4 text-sm font-semibold uppercase tracking-wider"
-              >
-                Start a Free Trial
-              </Link>
             </div>
           </div>
 
