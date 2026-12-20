@@ -159,7 +159,10 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 2. DEVICE COMPATIBILITY MARQUEE */}
+      {/* 2. PRICING SECTION (GBP £, 1 Stream / 2 Streams) — directly below hero */}
+      <PricingSection />
+
+      {/* 3. DEVICE COMPATIBILITY MARQUEE */}
       <DeviceMarquee />
 
       {/* 3. OUR ADVANTAGES (3-Column Grid) */}
@@ -368,9 +371,6 @@ export default function HomePage() {
           </div>
         </div>
       </section>
-
-      {/* 7. PRICING SECTION (GBP £, 1 Stream / 2 Streams) */}
-      <PricingSection />
 
       {/* 8. KEY FEATURES & WHY CHOOSE US */}
       <section className="py-16 sm:py-20">
